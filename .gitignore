@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+*.csv
+*.png
+*.pkl
+!MAE_result/
+!MAE_result/*.csv
+!MAE_result/*.png
+Results/
+data/
+checkpoints/
+log/
